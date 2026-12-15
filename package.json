@@ -1,0 +1,14 @@
+{
+  "name": "point-ai",
+  "version": "1.0.0",
+  "description": "Point Ai - a ChatGPT-style chat app powered by Gemini",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "license": "MIT"
+}
