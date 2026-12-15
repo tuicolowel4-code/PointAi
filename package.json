@@ -1,3 +1,4 @@
+
 {
   "name": "point-ai",
   "version": "1.0.0",
@@ -5,7 +6,8 @@
   "type": "module",
   "main": "server.js",
   "scripts": {
-    "start": "node --env-file=.env server.js"
+    "start": "node server.js",
+    "dev": "node --watch server.js"
   },
   "engines": {
     "node": ">=20.6"
